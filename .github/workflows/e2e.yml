@@ -28,3 +28,16 @@ jobs:
         env:
           JOURNI_EMAIL: ${{ secrets.JOURNI_EMAIL }}
           JOURNI_PASSWORD: ${{ secrets.JOURNI_PASSWORD }}
+
+  # GitHub disables scheduled workflows after 60 days without repository
+  # activity; re-enabling the workflow through the API resets that clock.
+  keepalive:
+    name: Keep the schedule enabled
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/e2e.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}
