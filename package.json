@@ -10,6 +10,6 @@
   },
   "devDependencies": {
     "playwright": "^1.64.1",
-    "trek-plugin-sdk": "^1.7.0"
+    "trek-plugin-sdk": "^1.10.0"
   }
 }
