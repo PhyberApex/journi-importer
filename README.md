@@ -60,6 +60,10 @@ The end-to-end test starts the dev host, signs in to Journi with the account in 
 
 Releases are signed and cut by the **release** workflow, see [RELEASING.md](./RELEASING.md).
 
+## Author
+
+Made by [Janis Walliser (PhyberApex)](https://phyberapex.de).
+
 ## License
 
 MIT. Forked from the Journi import of [raduwolf12/trip-importer](https://github.com/raduwolf12/trip-importer) (MIT).
